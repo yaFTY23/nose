@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para la mejor voleibolista ✨</title>
+    <style>
+        /* Definición de colores y estilos globales */
+        :root {
+            --azul-principal: #2196f3; /* Un azul deportivo y alegre */
+            --azul-brillante: #1976d2; /* Un azul más intenso para resaltar */
+            --color-fondo: #e3f2fd;   /* Un azul muy clarito de fondo */
+            --color-texto: #333333;   /* Un gris oscuro, más suave que el negro puro */
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: var(--color-fondo);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            overflow: hidden; /* Evita barras de desplazamiento si la pelota sube mucho */
+        }
+
+        /* Contenedor principal (La Tarjeta) */
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15); /* Sombra más suave y profunda */
+            max-width: 500px;
+            width: 90%;
+            border: 5px solid var(--azul-principal);
+            position: relative; /* Para posicionar elementos decorativos si quieres */
+            opacity: 0; /* Empieza invisible */
+            animation: fadeInCard 1.5s ease-out forwards; /* Efecto de entrada */
+        }
+
+        /* EFECTO 1: Animación de Entrada de la Tarjeta */
+        @keyframes fadeInCard {
+            from {
+                opacity: 0;
+                transform: translateY(20px); /* Viene un poco de abajo */
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* La Pelota de Voleibol */
+        .ball {
+            font-size: 80px; /* Un poco más grande para que destaque */
+            display: inline-block;
+            margin-bottom: 20px;
+            cursor: default; /* Evita que el cursor cambie al pasar sobre ella */
+            
+            /* EFECTO 2: Animación de Rebote (Float) */
+            animation: bounceBall 2.5s infinite ease-in-out;
+        }
+
+        /* Definición de la Animación de Rebote */
+        @keyframes bounceBall {
+            0%, 100% {
+                transform: translateY(0); /* Posición normal */
+            }
+            50% {
+                transform: translateY(-25px); /* Sube 25 píxeles */
+            }
+        }
+
+        /* El Mensaje Principal */
+        .message {
+            font-size: 1.4rem;
+            line-height: 1.6;
+            color: var(--color-texto);
+            font-weight: 500;
+        }
+
+        /* Resaltado del texto importante */
+        .highlight {
+            display: block; /* Ocupa toda la línea para más impacto */
+            margin-top: 15px;
+            color: var(--azul-brillante);
+            font-weight: bold;
+            font-size: 1.7rem; /* Un poco más grande */
+            letter-spacing: 1px; /* Espaciado entre letras */
+        }
+
+        /* Los emojis finales */
+        .decoration {
+            margin-top: 30px;
+            color: #ff9800; /* Un tono naranja para los destellos */
+            font-size: 1.3rem;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        
+        <div class="ball">🏐</div>
+        
+        <div class="message">
+            Hoy jugaste de maravilla, ¡felicidades!
+            No pude haber estado ahí para animarte, pero sé que tu esfuerzo no fue en vano.
+            Capaz hayan perdido, pero para mí <span class="highlight">eres la mejor voleibolista.</span>
+            No te desanimes, que será para la próxima que ganas. :D
+        </div>
+        
+        <div class="decoration">✨🏐✨❤️✨</div>
+    </div>
+
+</body>
+</html>
